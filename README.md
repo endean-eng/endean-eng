@@ -1,16 +1,15 @@
-## Hi there 👋
+### Elijah Dean
 
-<!--
-**endean-eng/endean-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical systems engineer (BSME / Applied Physics). Background in harsh-environment agricultural equipment design, fabrication, and commercial organic row-crop operations - translating physical failure-mode math, tolerance stacks, and strict state isolation into agentic AI workflows.
 
-Here are some ideas to get you started:
+**Engineering Lens**
+- **Asymmetric Failure Costs:** Software rollbacks are cheap; bad physical specs break steel. Agent harnesses need explicit abstention and verification gates rather than symmetric pass/fail scoring.
+- **Compounding Handoff Decay:** Unisolated upstream guesses decay exponentially across sequential agent steps (`P_clean = (1 - p_fab)^N`), making hard state boundaries more important than raw model rank.
+- **Deterministic Routing Over Opaque RAG:** Interdisciplinary engineering breaks semantic similarity—agents need inspectable index maps so they know what they *don't* need to open.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Active Foci**
+- [**`tokenme`**](https://github.com/endean-eng/tokenme) - Deterministic context routing via lightweight, agent-maintained index files so agents know what they *don't* need to open, cutting blind token ingestion and attention dilution.
+- [**`epistemic-state-bench`**](https://github.com/endean-eng/epistemic-state-bench) - Blind state-mixed (`S0 / S1 / SN`) benchmarking and two-stage expected-value scoring that tests whether models classify missing constraints and multi-valid trade spaces before executing.
+- [**`zero-telemetry-kids`**](https://github.com/endean-eng/zero-telemetry-kids) - Zero-telemetry static PWA maintained as a live, low-overhead proving ground for `TOKENME.txt` routing.
+
+**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/elijah-dean-312b9817b)
